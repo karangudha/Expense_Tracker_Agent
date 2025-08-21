@@ -1,15 +1,19 @@
 {
   "name": "finance_tracker_agent",
-  "module": "index.js",
+  "module": "agent.js",
   "type": "module",
   "private": true,
   "devDependencies": {
     "@types/bun": "latest"
   },
   "scripts": {
-    "dev": "index.js"
+    "dev": "node --env-file=.env agent.js"
   },
   "peerDependencies": {
     "typescript": "^5"
+  },
+  "dependencies": {
+    "groq-sdk": "^0.30.0",
+    "readline-sync": "^1.4.10"
   }
 }
